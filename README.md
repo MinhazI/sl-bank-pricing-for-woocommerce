@@ -83,6 +83,13 @@ Only when **Special Pricing** is enabled. Regular pricing remains unaffected oth
 
 ## Changelog
 
+### 1.1.0
+
+- Improved stability and compatibility with WordPress 6.9.
+- Enhanced security and data validation throughout the plugin.
+- Better error handling for edge cases.
+- Minor performance improvements.
+
 ### 1.0.0
 
 - Initial release.
