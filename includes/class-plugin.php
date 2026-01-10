@@ -460,6 +460,7 @@ class Plugin {
 									<p class="card-text mt-4">
 										<?php
 										echo sprintf(
+											/* translators: %s: Bank name */
 											esc_html__( 'Offer installments for %s customers', 'sl-bank-pricing-for-woocommerce' ),
 											'<b>' . esc_html( $bank ) . '</b>'
 										);
@@ -478,11 +479,11 @@ class Plugin {
 														<input type="checkbox" name="slbp_payment_options[<?php echo esc_attr( $bank ); ?>][installment][<?php echo esc_attr( $month ); ?>][enabled]" <?php echo esc_attr( $month_enabled ); ?> />
 													</div>
 													<div class="col-10">
-														<label><small><?php echo esc_html( sprintf( __( 'Surcharge %d months installment plans', 'sl-bank-pricing-for-woocommerce' ), $month ) ); ?></small></label>
+															<label><small><?php /* translators: %d: Number of months */ echo esc_html( sprintf( __( 'Surcharge %d months installment plans', 'sl-bank-pricing-for-woocommerce' ), $month ) ); ?></small></label>
 													</div>
 												</div>
 												<div class="input-group mb-3 input-group-sm">
-													<input type="number" step="1" class="form-control" placeholder="<?php esc_attr_e( 'Installment', 'sl-bank-pricing-for-woocommerce' ); ?>" aria-label="<?php esc_attr_e( 'Installment Duration', 'sl-bank-pricing-for-woocommerce' ); ?>" aria-describedby="installment-duration" name="slbp_payment_options[<?php echo esc_attr( $bank ); ?>][installment][<?php echo esc_attr( $month ); ?>][surcharge]" value="<?php echo $month_value; ?>" <?php echo esc_attr( $month_enabled ) ? '' : 'disabled'; ?> min="0">
+																	<input type="number" step="1" class="form-control" placeholder="<?php esc_attr_e( 'Installment', 'sl-bank-pricing-for-woocommerce' ); ?>" aria-label="<?php esc_attr_e( 'Installment Duration', 'sl-bank-pricing-for-woocommerce' ); ?>" aria-describedby="installment-duration" name="slbp_payment_options[<?php echo esc_attr( $bank ); ?>][installment][<?php echo esc_attr( $month ); ?>][surcharge]" value="<?php echo esc_attr( $month_value ); ?>" <?php echo esc_attr( $month_enabled ) ? '' : 'disabled'; ?> min="0">
 													<span class="input-group-text" id="slbp_percentage">%</span>
 												</div>
 											</div>
@@ -493,7 +494,8 @@ class Plugin {
 									<p class="card-text mt-4">
 										<?php
 										echo sprintf(
-											esc_html__( 'Offer a special discount for %s customers when they pay instantly. %s Set the field to zero (0) if you don\'t want to show a special price for this bank.', 'sl-bank-pricing-for-woocommerce' ),
+											/* translators: %1$s: Bank name, %2$s: HTML break tag */
+											esc_html__( 'Offer a special discount for %1$s customers when they pay instantly. %2$s Set the field to zero (0) if you don\'t want to show a special price for this bank.', 'sl-bank-pricing-for-woocommerce' ),
 											'<b>' . esc_html( $bank ) . '</b>',
 											'<br> <small><i>'
 										);
@@ -556,10 +558,7 @@ class Plugin {
 				$front_end_message = get_option( 'slbp_front_end_message', '' );
 
 				if ( ! empty( $front_end_message ) ) {
-					echo '<p class="slbp-custom-message">' . wp_kses_post( sprintf( __( 'Note: %s', 'sl-bank-pricing-for-woocommerce' ), $front_end_message ) ) . '</p>';
-				}
-
-				if ( $show_instant_prices ) {
+				/* translators: %s: Custom front-end message */
 					$this->display_instant_pricing( $banks, $product_price );
 				}
 				?>
@@ -684,6 +683,7 @@ class Plugin {
 								<?php
 								echo esc_html(
 									sprintf(
+										/* translators: %d: Number of months */
 										_n( 'per month for %d month', 'per month for %d months', $highest_duration, 'sl-bank-pricing-for-woocommerce' ),
 										$highest_duration
 									)

@@ -1,6 +1,10 @@
 # SL Bank Pricing for WooCommerce
 
-**SL Bank Pricing for WooCommerce** is a plugin that allows WooCommerce store admins to offer special pricing and installment plans for Sri Lankan bank customers. This plugin integrates seamlessly with WooCommerce, enabling custom pricing options for specific banks, including installment and instant payment plans.
+**Stable Tag:** 1.1.0
+**Tested up to:** 6.9
+**License:** GPLv2 or later
+
+Special pricing and installment plans for Sri Lankan bank customers in WooCommerce.
 
 ## Description
 
