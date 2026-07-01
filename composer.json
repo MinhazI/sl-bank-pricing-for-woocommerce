@@ -1,6 +1,6 @@
 {
     "name": "minhaz/sl-bank-pricing",
-    "description": "WooCommerce plugin for Sri Lankan bank customers: special pricing, installment plans, and localized payment options.",
+    "description": "WooCommerce plugin for Sri Lankan bank customers: special pricing, installment plans, bank transfer and localized payment options.",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
     "autoload": {
@@ -15,5 +15,13 @@
         }
     ],
     "minimum-stability": "stable",
-    "require": {}
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.9"
+    },
+    "scripts": {
+        "lint": "phpcs --standard=phpcs.xml.dist"
+    }
 }

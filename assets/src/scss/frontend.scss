@@ -1,0 +1,192 @@
+// SL Bank Pricing — storefront styles.
+// BEM naming, mobile-first (base rules target small screens; min-width
+// queries layer on tablet/desktop enhancements).
+
+.slbp-pricing {
+    margin-top: 24px;
+
+    &__title {
+        margin-bottom: 8px;
+    }
+
+    &__message {
+        font-size: 0.9em;
+        color: #555;
+    }
+
+    &__section {
+        margin-top: 16px;
+    }
+
+    &__subtitle {
+        margin-bottom: 8px;
+    }
+
+    &__bnpl-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 8px 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &__bnpl-badge {
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: #f0f0f1;
+        font-size: 0.85em;
+    }
+
+    &__bnpl-badge-link {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    &__instant-list,
+    &__installment-list {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+
+        @media (min-width: 600px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (min-width: 900px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    &__instant-card,
+    &__installment-card {
+        position: relative;
+        padding: 16px;
+        border: 1px solid #e0e0e0;
+        border-radius: 6px;
+        text-align: center;
+    }
+
+    &__instant-card-badge {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        margin: 0;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: #d63638;
+        color: #fff;
+        font-size: 0.75em;
+    }
+
+    &__instant-card-logo,
+    &__installment-card-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 48px;
+        margin: 0 auto 8px;
+
+        img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+    }
+
+    &__logo-fallback {
+        font-weight: 600;
+        font-size: 12px;
+        color: #50575e;
+    }
+
+    &__instant-card-price,
+    &__installment-card-price {
+        margin: 0;
+    }
+
+    &__installment-card-term {
+        font-size: 0.8em;
+        color: #777;
+    }
+}
+
+.slbp-bank-transfer {
+    margin: 24px 0;
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+
+    &__title {
+        margin-top: 0;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+
+        @media (min-width: 600px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    &__account {
+        padding: 12px;
+        border: 1px solid #f0f0f1;
+        border-radius: 4px;
+    }
+
+    &__account-bank {
+        margin: 0 0 6px;
+        font-weight: 600;
+    }
+
+    &__account-details {
+        margin: 0;
+
+        dt {
+            font-size: 0.8em;
+            color: #777;
+        }
+
+        dd {
+            margin: 0 0 6px;
+        }
+    }
+}
+
+.slbp-slip-upload {
+    margin: 24px 0;
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+
+    &__title {
+        margin-top: 0;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+
+        @media (min-width: 600px) {
+            flex-direction: row;
+            align-items: center;
+        }
+    }
+
+    &__status {
+        margin: 0;
+        font-size: 0.9em;
+    }
+
+    &__done {
+        color: #1a7f37;
+    }
+}
