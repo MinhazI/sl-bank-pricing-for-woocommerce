@@ -9,16 +9,23 @@ This plugin uses GitHub Actions to automatically deploy from GitHub to the WordP
 ### Deployment Steps
 
 1. **Update Version Number**
-   - Update the version in `sl-bank-pricing.php` (Version header)
+   - Update the version in `sl-bank-pricing.php` (Version header and the `SLBP_VERSION` constant)
    - Update the changelog in `README.md`
 
-2. **Commit Changes**
+2. **Build assets and vendor autoloader**
+   ```bash
+   npm install --include=dev && npm run build
+   composer install --no-dev -o
+   ```
+   `assets/dist/*` and `vendor/*` must be committed and up to date before tagging — the deploy workflow pushes the repository contents as-is, there's no build step on WordPress.org. `.distignore` keeps the dev-only sources (`assets/src`, `node_modules`, `composer.json`, `phpcs.xml.dist`, etc.) out of the SVN release.
+
+3. **Commit Changes**
    ```bash
    git add .
    git commit -m "Version X.Y.Z"
    ```
 
-3. **Create and Push Tag**
+4. **Create and Push Tag**
    ```bash
    git tag X.Y.Z
    git push origin main

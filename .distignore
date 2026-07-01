@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.distignore
+node_modules
+assets/src
+vite.config.js
+package.json
+package-lock.json
+composer.json
+composer.lock
+phpcs.xml.dist
+DEVELOP.md

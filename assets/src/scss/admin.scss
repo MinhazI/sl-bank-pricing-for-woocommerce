@@ -1,0 +1,113 @@
+// SL Bank Pricing — admin settings page styles.
+// BEM naming, mobile-first (base rules target small screens; min-width
+// queries layer on tablet/desktop enhancements).
+
+.slbp-settings {
+    &__nav {
+        margin-bottom: 16px;
+    }
+
+    &__tab-panel {
+        max-width: 900px;
+    }
+}
+
+.slbp-bank-checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+
+    &__item {
+        padding: 4px 0;
+    }
+
+    @media (min-width: 600px) {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 900px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.slbp-bank-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+
+    @media (min-width: 782px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 1200px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.slbp-bank-card {
+    padding: 16px;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    background: #fff;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+
+    &__logo-preview {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+        border-radius: 4px;
+        background: #f0f0f1;
+        overflow: hidden;
+
+        img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+    }
+
+    &__logo-fallback {
+        font-weight: 600;
+        font-size: 12px;
+        color: #50575e;
+    }
+
+    &__name {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    &__installment {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 16px;
+        padding: 6px 0;
+        border-top: 1px solid #f0f0f1;
+    }
+
+    &__surcharge input {
+        width: 70px;
+        margin: 0 4px;
+    }
+}
+
+.slbp-bnpl-field-group input[type='text'],
+.slbp-bnpl-field-group input[type='url'] {
+    width: 100%;
+    max-width: 320px;
+}
