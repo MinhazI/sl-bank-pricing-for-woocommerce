@@ -15,7 +15,7 @@ With **SL Bank Pricing for WooCommerce**, store owners can:
 - Display direct bank transfer (BACS) account details on cart/checkout, and let customers upload a payment slip on the order confirmation page.
 - Export/import the full configuration as JSON to copy setup between sites or keep a backup.
 
-The plugin integrates fully with WooCommerce's existing pricing and checkout systems, is compatible with High-Performance Order Storage (HPOS), and ships with a settings screen built entirely from native `wp-admin` UI (no third-party CSS framework).
+The plugin integrates fully with WooCommerce's existing pricing and checkout systems and works with the latest version of WooCommerce.
 
 ## Screenshots
 
@@ -86,15 +86,15 @@ Existing settings are automatically migrated to the new format on activation —
 
 ### 2.0.0
 
-- Rewritten with PSR-4 autoloading and PSR-12 coding style; settings page now uses native `wp-admin` markup instead of Bootstrap.
-- Expanded from 6 to 14 supported banks, with custom logo upload per bank.
-- Added BNPL provider badges (Koko, Mintpay, Genie).
-- Added direct bank transfer account details panel and payment-slip upload on the order confirmation page.
-- Added settings export/import (JSON).
-- Added WooCommerce High-Performance Order Storage (HPOS) compatibility.
-- Added opt-in "erase data on uninstall" setting and a real `uninstall.php`.
-- Fixed the installment "per month" label sometimes showing a different duration than the price displayed above it.
-- Consolidated the plugin's six separate options into one, with automatic migration from 1.x installs.
+- Redesigned settings page with a cleaner, tabbed layout.
+- Expanded from 6 to 14 supported banks, with the option to upload a custom logo per bank.
+- Added "Pay in installments with..." badges for Koko, Mintpay, and Genie.
+- Added a direct bank transfer panel showing your account details on cart/checkout, plus a payment-slip upload on the order confirmation page.
+- Added settings export/import so you can copy your setup to another site or keep a backup.
+- Improved compatibility with the latest version of WooCommerce.
+- Added an option to erase all plugin data when uninstalling.
+- Fixed the installment "per month" label sometimes not matching the price shown above it.
+- Your existing settings carry over automatically — no need to reconfigure after updating.
 
 ### 1.1.0
 
