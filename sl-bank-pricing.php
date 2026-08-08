@@ -4,7 +4,7 @@
  * Plugin Name:       SL Bank Pricing for WooCommerce
  * Plugin URI:        https://minhazimohamed.com/sl-bank-pricing-for-woocommerce/
  * Description:       Special pricing, installment plans, bank transfer & BNPL badges for Sri Lankan bank customers.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Requires at least: 5.9
  * Requires PHP:      7.4
  * Author:            Minhaz Irphan Mohamed
@@ -25,7 +25,7 @@ if (! defined('ABSPATH')) {
 }
 
 if (! defined('SLBP_VERSION')) {
-    define('SLBP_VERSION', '2.0.0');
+    define('SLBP_VERSION', '2.0.1');
 }
 
 require_once __DIR__ . '/vendor/autoload.php';

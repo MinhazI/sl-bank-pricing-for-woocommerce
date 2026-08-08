@@ -1,7 +1,7 @@
 # SL Bank Pricing for WooCommerce
 
-**Stable Tag:** 2.0.0
-**Tested up to:** 6.9
+**Stable Tag:** 2.0.1
+**Tested up to:** 7.0
 **License:** GPLv2 or later
 
 Special pricing, installment plans, direct bank transfer, and BNPL badges for Sri Lankan bank customers in WooCommerce.
@@ -83,6 +83,11 @@ No. Bank pricing, BNPL badges, and bank transfer details are all informational/d
 Existing settings are automatically migrated to the new format on activation — nothing is lost.
 
 ## Changelog
+
+### 2.0.1
+
+- Restored the plugin icon on the WordPress.org listing.
+- Tested with WordPress 7.0.
 
 ### 2.0.0
 

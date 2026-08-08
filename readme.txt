@@ -2,10 +2,10 @@
 Contributors: minhazmohamed
 Tags: woocommerce, sri lanka, installments, bank transfer, bnpl
 Requires at least: 5.9
-Tested up to: 6.9
+Tested up to: 7.0
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,6 +73,10 @@ Existing settings are automatically migrated to the new format on activation —
 
 == Changelog ==
 
+= 2.0.1 =
+* Restored the plugin icon on the WordPress.org listing.
+* Tested with WordPress 7.0.
+
 = 2.0.0 =
 * Redesigned settings page with a cleaner, tabbed layout.
 * Expanded from 6 to 14 supported banks, with the option to upload a custom logo per bank.
@@ -94,6 +98,9 @@ Existing settings are automatically migrated to the new format on activation —
 * Initial release.
 
 == Upgrade Notice ==
+
+= 2.0.1 =
+Maintenance release: restores the plugin icon on the listing and confirms WordPress 7.0 compatibility.
 
 = 2.0.0 =
 Major update: 14 banks, BNPL badges, bank transfer panel with payment-slip upload, and settings export/import. Existing settings migrate automatically.
