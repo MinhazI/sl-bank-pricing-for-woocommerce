@@ -1,7 +1,7 @@
 {
     "name": "sl-bank-pricing-for-woocommerce",
     "private": true,
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "Dev-only build tooling (SCSS/JS via Vite) for SL Bank Pricing for WooCommerce. Not required on the live site — assets/dist is committed.",
     "scripts": {
         "build": "vite build",
