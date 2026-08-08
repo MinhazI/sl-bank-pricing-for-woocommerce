@@ -22,6 +22,29 @@ class ComposerStaticInit2db2ef88db10d6f921b43c311ffdd128
 
     public static $classMap = array (
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
+        'Minhaz\\SlBankPricing\\Activator' => __DIR__ . '/../..' . '/includes/Activator.php',
+        'Minhaz\\SlBankPricing\\Admin\\Assets' => __DIR__ . '/../..' . '/includes/Admin/Assets.php',
+        'Minhaz\\SlBankPricing\\Admin\\ExportImport' => __DIR__ . '/../..' . '/includes/Admin/ExportImport.php',
+        'Minhaz\\SlBankPricing\\Admin\\SettingsPage' => __DIR__ . '/../..' . '/includes/Admin/SettingsPage.php',
+        'Minhaz\\SlBankPricing\\Admin\\SettingsRegistrar' => __DIR__ . '/../..' . '/includes/Admin/SettingsRegistrar.php',
+        'Minhaz\\SlBankPricing\\Admin\\Tabs\\AdvancedTab' => __DIR__ . '/../..' . '/includes/Admin/Tabs/AdvancedTab.php',
+        'Minhaz\\SlBankPricing\\Admin\\Tabs\\BankTransferTab' => __DIR__ . '/../..' . '/includes/Admin/Tabs/BankTransferTab.php',
+        'Minhaz\\SlBankPricing\\Admin\\Tabs\\BanksTab' => __DIR__ . '/../..' . '/includes/Admin/Tabs/BanksTab.php',
+        'Minhaz\\SlBankPricing\\Admin\\Tabs\\GeneralTab' => __DIR__ . '/../..' . '/includes/Admin/Tabs/GeneralTab.php',
+        'Minhaz\\SlBankPricing\\Banks\\Bank' => __DIR__ . '/../..' . '/includes/Banks/Bank.php',
+        'Minhaz\\SlBankPricing\\Banks\\BankRepository' => __DIR__ . '/../..' . '/includes/Banks/BankRepository.php',
+        'Minhaz\\SlBankPricing\\Banks\\BnplProvider' => __DIR__ . '/../..' . '/includes/Banks/BnplProvider.php',
+        'Minhaz\\SlBankPricing\\Banks\\BnplRepository' => __DIR__ . '/../..' . '/includes/Banks/BnplRepository.php',
+        'Minhaz\\SlBankPricing\\Compatibility\\Hpos' => __DIR__ . '/../..' . '/includes/Compatibility/Hpos.php',
+        'Minhaz\\SlBankPricing\\Frontend\\Assets' => __DIR__ . '/../..' . '/includes/Frontend/Assets.php',
+        'Minhaz\\SlBankPricing\\Frontend\\BankTransferNotice' => __DIR__ . '/../..' . '/includes/Frontend/BankTransferNotice.php',
+        'Minhaz\\SlBankPricing\\Frontend\\ProductPriceDisplay' => __DIR__ . '/../..' . '/includes/Frontend/ProductPriceDisplay.php',
+        'Minhaz\\SlBankPricing\\Frontend\\SlipUpload' => __DIR__ . '/../..' . '/includes/Frontend/SlipUpload.php',
+        'Minhaz\\SlBankPricing\\Migrator' => __DIR__ . '/../..' . '/includes/Migrator.php',
+        'Minhaz\\SlBankPricing\\Plugin' => __DIR__ . '/../..' . '/includes/Plugin.php',
+        'Minhaz\\SlBankPricing\\Pricing\\PricingCalculator' => __DIR__ . '/../..' . '/includes/Pricing/PricingCalculator.php',
+        'Minhaz\\SlBankPricing\\Support\\Options' => __DIR__ . '/../..' . '/includes/Support/Options.php',
+        'Minhaz\\SlBankPricing\\Support\\Sanitizer' => __DIR__ . '/../..' . '/includes/Support/Sanitizer.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
