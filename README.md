@@ -22,12 +22,12 @@ The plugin integrates fully with WooCommerce's existing pricing and checkout sys
 1. **Configure Installment and Instant Pricing**
    Admin view for setting up special pricing options for different Sri Lankan banks.
 
-   ![Screenshot of settings panel](assets/screenshot-1.png)
+   ![Screenshot of settings panel](.wordpress-org/screenshot-1.png)
 
 2. **Product Page View**
    Front-end view of the special pricing and installment options displayed to customers.
 
-   ![Screenshot of product page](assets/screenshot-2.png)
+   ![Screenshot of product page](.wordpress-org/screenshot-2.png)
 
 ## Installation
 
